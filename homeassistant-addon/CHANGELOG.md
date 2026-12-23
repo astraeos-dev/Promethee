@@ -1,5 +1,9 @@
 # Journal des modifications
 
+## 0.5.2
+
+- Le logo d'Astræos signe le bas de la page : il se trace la première fois qu'il apparaît à l'écran.
+
 ## 0.5.1
 
 - **Nouvel article** : le champ « Nom » propose une liste de matériel courant (90 références

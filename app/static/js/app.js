@@ -65,7 +65,18 @@ async function route() {
 }
 
 window.addEventListener("hashchange", route);
-route();
+route().then(showSignature);
+
+// The Astræos logo of the footer draws itself once (CSS inside the SVG file): the file is loaded when the footer first
+// comes into view, after the first page is filled.
+function showSignature() {
+  const image = document.querySelector(".signature img");
+  new IntersectionObserver((entries, observer) => {
+    if (!entries.some((entry) => entry.isIntersecting)) return;
+    image.src = image.dataset.src;
+    observer.disconnect();
+  }).observe(image);
+}
 
 // ---------- Inventory ----------
 
