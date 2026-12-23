@@ -16,7 +16,9 @@
 ou bien `docker compose up -d`, puis ouvrir <http://localhost:8080>. Une idée, un problème ?
 [Ouvrir une demande](https://github.com/astraeos-dev/Promethee/issues/new/choose).
 
-**Projet actif** · un des projets d'Astraeos : [site web](https://astraeos-dev.github.io/personnal-site/)
+<a href="https://astraeos-dev.github.io/Gaia/"><img src="assets/brand/astraeos-signature.svg" height="48" alt="Astræos"></a>
+
+**Projet actif** · un des projets d'Astræos : [site web](https://astraeos-dev.github.io/Gaia/)
 
 ---
 
